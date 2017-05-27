@@ -17,6 +17,13 @@
 * Sims
 * GTA
 
+## Assets made by Communities:
+* Software such as Unreal Engine 4 can also make use of 3D assets made by others. Many need to be paid for, but there
+are free objects, characters, landscapes and more that can be found.
+* [Unreal Engine Marketplace](https://www.unrealengine.com/marketplace)
+* [Unity Asset Store](https://www.assetstore.unity3d.com/en/)
+* [TurboSquid](https://www.turbosquid.com/)
+
 ## Life logging/Time use
 * Some people have been recording their lives and applying data analysis to them
 * Governments do surveys of how their citizens spend their time and money
