@@ -1,8 +1,8 @@
 ## Formalisation of Concepts in Language:
-* Wordnet
+* [Wordnet](https://wordnet.princeton.edu/)
 * Specific Visual Examples of Concepts in Language
-* www.Image-Net.org
-* Places.csail.mit.edu
+* [Image-Net](http://www.image-net.org/)
+* [Places.csail.mit.edu](http://places.csail.mit.edu)
 
 ## Commonsense Databases of logical statements:
 * ConceptNet
