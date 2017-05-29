@@ -24,6 +24,18 @@ are free objects, characters, landscapes and more that can be found.
 * [Unity Asset Store](https://www.assetstore.unity3d.com/en/)
 * [TurboSquid](https://www.turbosquid.com/)
 
-## Life logging/Time use
+## Life logging/Time use:
 * Some people have been recording their lives and applying data analysis to them
 * Governments do surveys of how their citizens spend their time and money
+
+## Software available for use:
+* There is online software available to be used that assists with group work.
+* [Slack](https://slack.com/)
+* [Trello](https://trello.com/)
+* [Dropbox](https://www.dropbox.com/)
+* [Google Docs](https://docs.google.com/)
+
+## Software for communicating:
+* There is also software available for use when it comes to contacting the group.
+* [Skype](https://www.skype.com/en/)
+* [Discord](https://discordapp.com/)
