@@ -64,6 +64,7 @@ Writing/Digital
 
 -	Reading product package or receipt
 -	Entering a pin code for paying by card
+-       Checkout staff using the computer at check out
 
 
 Sounds
