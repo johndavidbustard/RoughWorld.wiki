@@ -32,10 +32,9 @@ Items
 -	Bags for life
 
 NPCs (also objects)
--	Store staff
-o	Checkout
-o	Floor
-o	Manager
+-	Checkout staff
+-	Floor staff
+-	Manager
 -	Other shoppers
 
 Player Character actions/
@@ -61,10 +60,10 @@ Player Character actions/
 -	Getting into the car
 -	Closing car door from inside
 
--	Writing/Digital
+Writing/Digital
 
-o	Reading product package or receipt
-o	Entering a pin code for paying by card
+-	Reading product package or receipt
+-	Entering a pin code for paying by card
 
 
 Sounds
