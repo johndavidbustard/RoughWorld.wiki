@@ -27,6 +27,7 @@ are free objects, characters, landscapes and more that can be found.
 ## Life logging/Time use:
 * Some people have been recording their lives and applying data analysis to them
 * Governments do surveys of how their citizens spend their time and money
+* A day in the life of Americans: [Flowing Data](https://flowingdata.com/2015/12/15/a-day-in-the-life-of-americans/)
 
 ## Software available for use:
 * There is online software available to be used that assists with group work.
