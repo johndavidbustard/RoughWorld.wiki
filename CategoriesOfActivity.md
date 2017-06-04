@@ -12,51 +12,78 @@ These categories are likely to change and within each category there are likely 
 
 ## Personal
 [[Sleeping]]
+
 [[Grooming]]
+
 [[Eating]]
+
 [[Exercising]]
+
 [[Entertainment]]
 
 ## Home
 [[Cooking]]
+
 [[Cleaning]]
+
 [[Paperwork]]
+
 [[DIY]]
+
 [[Gardening]]
 
 ## Going Out
 [[Transport]]
+
 [[Shopping]]
 
 ## Social
 [[Socialising]]
+
 [[Romance]]
+
 [[Children]]
+
 [[Pets]]
 
 ## Education
 [[School]]
+
 [[University]]
 
 ## Institutions
 [[Medical]]
+
 [[Crime]]
+
 [[Politics]]
+
 [[ReligionAndSpirituality]]
 
 ## Jobs
 [[Farming]]
+
 [[Construction]]
+
 [[Retail]]
+
 [[Fashion]]
+
 [[Restaurant]]
+
 [[IT]]
+
 [[Finance]]
+
 [[Management]]
+
 [[Charity]]
+
 [[Security]]
+
 [[Military]]
 
 ## Events
 [[Holiday]]
+
 [[HistoricEvents]]
