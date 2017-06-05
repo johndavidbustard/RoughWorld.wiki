@@ -38,6 +38,8 @@ are free objects, characters, landscapes and more that can be found.
 * [Dropbox](https://www.dropbox.com/)
 * [Google Docs](https://docs.google.com/)
 
+[Click here for the Trello board for the project](https://trello.com/roughworld)
+
 ## Software for communicating:
 * There is also software available for use when it comes to contacting the group.
 * [Skype](https://www.skype.com/en/)
