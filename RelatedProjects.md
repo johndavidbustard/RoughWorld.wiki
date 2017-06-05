@@ -43,4 +43,4 @@ are free objects, characters, landscapes and more that can be found.
 * [Skype](https://www.skype.com/en/)
 * [Discord](https://discordapp.com/)
 
-[Discord channel for the project](https://discord.gg/YSCnbcy)
+[Click here for the Discord channel for the project](https://discord.gg/YSCnbcy)
