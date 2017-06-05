@@ -1,6 +1,7 @@
 ## Formalisation of Concepts in Language:
 * [Wordnet](https://wordnet.princeton.edu/)
-* Specific Visual Examples of Concepts in Language
+
+## Specific Visual Examples of Concepts in Language
 * [Image-Net](http://www.image-net.org/)
 * [Places.csail.mit.edu](http://places.csail.mit.edu)
 
