@@ -17,6 +17,7 @@
 * It is possible to obtain lists of 3d assets including objects, animations from these games. They provide another perspective on the core items, locations and character animations that make up everyday life.
 * Sims
 * GTA
+* Cities Skylines
 
 ## Assets made by Communities:
 * Software such as Unreal Engine 4 can also make use of 3D assets made by others. Many need to be paid for, but there
