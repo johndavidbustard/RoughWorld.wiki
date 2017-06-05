@@ -42,3 +42,5 @@ are free objects, characters, landscapes and more that can be found.
 * There is also software available for use when it comes to contacting the group.
 * [Skype](https://www.skype.com/en/)
 * [Discord](https://discordapp.com/)
+
+[Discord channel for the project](https://discord.gg/YSCnbcy)
