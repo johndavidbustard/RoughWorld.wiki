@@ -9,3 +9,6 @@ Obtain any assets for these examples:
 * Images of rooms
 * Images of objects
 
+Visualise the dataset
+
+Tool to aid adding instances to the data
