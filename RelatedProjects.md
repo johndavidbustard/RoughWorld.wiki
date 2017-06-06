@@ -9,9 +9,10 @@
 * ConceptNet
 * OpenCYC
 
-## Semantic Web Ontologies:
+## Semantic Web Ontologies and other Factual Datasets:
 * Yago
 * Sumo
+* [DBpedia](http://mappings.dbpedia.org/server/ontology/classes/)
 
 ## Moddable Realistic PC Computer Games:
 * It is possible to obtain lists of 3d assets including objects, animations from these games. They provide another perspective on the core items, locations and character animations that make up everyday life.
