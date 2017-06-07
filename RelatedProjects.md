@@ -33,6 +33,7 @@ are free objects, characters, landscapes and more that can be found.
 
 ## Research on constructing models from instances
 * (Objects) [Deformation-Driven Shape Correspondence via Shape Recognition](http://kevinkaixu.net/projects/scsc.html)
+* (Objects) [Learning Hierarchical Shape Segmentation and Labeling from Online Repositories](http://cs.stanford.edu/~ericyi/project_page/hier_seg/index.html)
 
 ## Life logging/Time use:
 * Some people have been recording their lives and applying data analysis to them
