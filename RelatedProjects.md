@@ -6,6 +6,8 @@
 * [Image-Net](http://www.image-net.org/)
 * [Places.csail.mit.edu](http://places.csail.mit.edu)
 * [COCO](https://pjreddie.com/projects/coco-mirror/)
+* (For poses) [A generative model of people in clothing](http://files.is.tuebingen.mpg.de/classner/gp/)
+* (For poses) [FashionPose](http://www.dantone.me/datasets/fashionpose/)
 
 ## Commonsense Databases of logical statements:
 * ConceptNet
