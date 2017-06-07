@@ -5,6 +5,7 @@
 ## Specific Visual Examples of Concepts in Language
 * [Image-Net](http://www.image-net.org/)
 * [Places.csail.mit.edu](http://places.csail.mit.edu)
+* [COCO](https://pjreddie.com/projects/coco-mirror/)
 
 ## Commonsense Databases of logical statements:
 * ConceptNet
