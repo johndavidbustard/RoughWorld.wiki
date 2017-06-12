@@ -8,6 +8,7 @@ Obtain any assets for these examples:
 * Floor plans
 * Images of rooms
 * Images of objects
+* 3D Models of objects (Sketchup, Shapenet)
 
 Visualise the dataset
 
