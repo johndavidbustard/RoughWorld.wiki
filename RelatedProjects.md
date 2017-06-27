@@ -30,6 +30,7 @@ are free objects, characters, landscapes and more that can be found.
 * [Unreal Engine Marketplace](https://www.unrealengine.com/marketplace)
 * [Unity Asset Store](https://www.assetstore.unity3d.com/en/)
 * [TurboSquid](https://www.turbosquid.com/)
+* [3dmdb](http://3dmdb.com/)
 
 ## Research on constructing models from instances
 * (Objects) [Deformation-Driven Shape Correspondence via Shape Recognition](http://kevinkaixu.net/projects/scsc.html)
