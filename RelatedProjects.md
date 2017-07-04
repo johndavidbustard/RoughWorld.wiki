@@ -9,6 +9,9 @@
 * (For poses) [A generative model of people in clothing](http://files.is.tuebingen.mpg.de/classner/gp/)
 * (For poses) [FashionPose](http://www.dantone.me/datasets/fashionpose/)
 
+## Taxonomy of Instances of Classes of Object
+* [Amazon product API] (https://affiliate-program.amazon.co.uk/gp/advertising/api/detail/main.html)
+
 ## Commonsense Databases of logical statements:
 * ConceptNet
 * OpenCYC
@@ -40,6 +43,9 @@ are free objects, characters, landscapes and more that can be found.
 * Some people have been recording their lives and applying data analysis to them
 * Governments do surveys of how their citizens spend their time and money
 * A day in the life of Americans: [Flowing Data](https://flowingdata.com/2015/12/15/a-day-in-the-life-of-americans/)
+
+## Crowd sourcing websites
+* [Open food facts](https://world.openfoodfacts.org/)
 
 ## Software available for use:
 * There is online software available to be used that assists with group work.
