@@ -12,6 +12,9 @@
 ## Taxonomy of Instances of Classes of Object
 * [Amazon product API] (https://affiliate-program.amazon.co.uk/gp/advertising/api/detail/main.html)
 
+## Models of Objects
+* [How objects are made] (http://www.madehow.com/)
+
 ## Commonsense Databases of logical statements:
 * ConceptNet
 * OpenCYC
